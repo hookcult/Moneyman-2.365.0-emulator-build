@@ -127,3 +127,7 @@ The splash draws, the onboarding carousel comes up, and the app stays alive acro
 - Not a Play Store install. No Play updates, no Play billing, no licence checks.
 - Updates have to be re-patched. A new version means a new `classes4.dex` and the same four steps again, and the obfuscated class names change between releases.
 - Unofficial. Repackaged for emulator use, not distributed by Moneyman.
+
+## Download
+
+https://www.mediafire.com/file/t27k1bfr25kvq8o/moneyman_emulator_unlocked.apk/file
